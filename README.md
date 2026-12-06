@@ -59,6 +59,8 @@
 | 2-19 | 저장과 불러오기 (SaveGame) | 곧 공개 | 준비 중 |
 | 2-20 | 데이터 테이블 · 데이터 에셋 | 곧 공개 | [ue59_after_B2-19.zip](https://github.com/vis7078/ue59-practice/raw/main/zips/ue59_after_B2-19.zip) |
 | 2-21 | 게임플레이 태그 · 소프트 레퍼런스와 비동기 로드 | 곧 공개 | [ue59_after_B2-20.zip](https://github.com/vis7078/ue59-practice/raw/main/zips/ue59_after_B2-20.zip) |
+| 2-22 | 디버깅: 브레이크포인트 · 감시 · 비주얼 로거 | 곧 공개 | [ue59_after_B2-21.zip](https://github.com/vis7078/ue59-practice/raw/main/zips/ue59_after_B2-21.zip) |
+| 2-23 | 블루프린트 정리법: 코멘트 · 리루트 노드 · 함수 라이브러리 | 곧 공개 | [ue59_after_B2-22.zip](https://github.com/vis7078/ue59-practice/raw/main/zips/ue59_after_B2-22.zip) |
 
 파일 이름의 `after_B2-17`은 「본강 2-17 강의가 끝난 상태」라는 뜻이에요. 모든 파일은 [zips](zips) 폴더에 있어요.
 
@@ -66,3 +68,4 @@
 
 - 강의 영상을 찍을 때 쓴 프로젝트에서 강의별로 되돌려 만든 사본이에요. 강의 중에 저장하지 않고 넘어간 변경은 들어 있지 않을 수 있어요.
 - 새 강의가 올라오면 그 앞 강의가 끝난 상태의 파일을 여기에 더해요.
+- 2부가 끝난 상태(2-23까지)는 [ue59_after_B2-23.zip](https://github.com/vis7078/ue59-practice/raw/main/zips/ue59_after_B2-23.zip)이에요.
